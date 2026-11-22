@@ -83,7 +83,7 @@ The PCB also looks good. but it is quite funny how large the capacitor is 22mm d
 
 ![image](https://halflife.hackclub-assets.com/sessions/91HF73JHUwEio9xtrq7tRJvOd8KiT0lT/812517c29959ded49be2d81901d613d62bff4b5b222bdf5c77c9448fa4b9c490.png)
 
-# Bom
+# Bom 
 I did the BOM. I found most of the parts but then i ended up over budget. So I didn't know what I will do.
 
 ![Screenshot 2026-11-07 170201](https://halflife.hackclub-assets.com/sessions/91HF73JHUwEio9xtrq7tRJvOd8KiT0lT/fb928efff9aec615bc3dafbb902c196d4ef3cecc7112ad8b7046a485fb354eec.png)
@@ -130,7 +130,7 @@ I updated my BOM to include the PCB which is only $4 + shipping. The rest of my 
 
 # CAD
 ## Stepper
-I started by deriving the nema 23 stepper into fusion. I got it from grabcad but I had to fix the mistakes. I changed it so the output was a 6.35mm d shaft, originally it was circular which is wrong.
+I started by deriving the nema 23 stepper into fusion. I got it from grabcad but I had to fix the mistakes. I changed it so the output was a 6.35mm d shaft, originally it was circular which is wrong. 
 
 ![1000009834](https://halflife.hackclub-assets.com/sessions/91HF73JHUwEio9xtrq7tRJvOd8KiT0lT/16ffc4b9d41374bb0be68b621ce85da87b90cdb7a35c1d9197f69ed38f1fbfa7.png)
 
@@ -139,14 +139,14 @@ Then I created the gears with GF Gear Generator, a addon/ utility I installed in
 
 ![1000009835](https://halflife.hackclub-assets.com/sessions/91HF73JHUwEio9xtrq7tRJvOd8KiT0lT/534059aa1eafb96d686e04f61804985f04c0ce7a00c3d7fb5aef750eb2f3d678.png)
 ## Mounting
-When I was figuring how to mount the gears, I decided to use a faceplate attached to the stepper with a hole for the bearing to slot into. The are alignment rods of one side to fix the plate to the stepper. The plate also wraps around the doors of the stepper.
+When I was figuring how to mount the gears, I decided to use a faceplate attached to the stepper with a hole for the bearing to slot into. The are alignment rods of one side to fix the plate to the stepper. The plate also wraps around the doors of the stepper. 
 
 ![1000009837](https://halflife.hackclub-assets.com/sessions/91HF73JHUwEio9xtrq7tRJvOd8KiT0lT/38aa1e29eef8c1574b3a5dc3d38c1b214cd1118ccfb131926a662e40cc6a0a70.png)
-## Handle
+## Handle 
 The handle is made up of two parts. The main bit which attaches to the large gear via alignment pins and M3 screws and the knob which is attached via a bearing at the end of the handle. The entire handle is about 90mm long to give a balance of leverage and turning comfort. I made the knob bit to have a pin/ bit sticking out the bottom to fit into a bearing so it can spin easier. There is also a cut out with tolerances in the main handle for the bearing to push fit inside.
 
 ![1000009836](https://halflife.hackclub-assets.com/sessions/91HF73JHUwEio9xtrq7tRJvOd8KiT0lT/5a815bacfc27a1923f11057685fe58209336d1b077b82f667824bcd35d8056de.png)
-
+ 
 ![image](https://halflife.hackclub-assets.com/sessions/91HF73JHUwEio9xtrq7tRJvOd8KiT0lT/cbe92b15b1c94b8379b1a03e6862fdf99c1efc60869272706020f432f3db5b9a.png)
 
 ### 2026-11-08: # Repo
@@ -190,7 +190,7 @@ Also changing the PCB made me think about wires and I was originally planning to
 
 **3.75h**
 
-# CAD
+# CAD 
 I changed the CAD design slightly and derived a 18650 holder and edited it to fit my needs. I also changed the mount slightly to make it look more aesthetical and use less material so be cheaper. I did a 1x and 2x 18650 holder to see which was cheaper, the 2x was...
 
 ![image](https://halflife.hackclub-assets.com/sessions/91HF73JHUwEio9xtrq7tRJvOd8KiT0lT/bd2a58bedc6b56ba99f15a26eb86d687d1649f5d6a95751dd1e5ffd1f7b21260.png)
