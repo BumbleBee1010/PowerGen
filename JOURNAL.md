@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 5 | Tier 3 | 44.95h | 11 |
+| Week 5 | Tier 3 | 45h | 11 |
 
 ## Contents
 
@@ -128,7 +128,7 @@ I updated my BOM to include the PCB which is only $4 + shipping. The rest of my 
 
 ### 2026-11-08: # CAD
 
-**4.75h**
+**4.8h**
 
 # CAD
 ## Stepper
