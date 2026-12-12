@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 5 | Tier 3 | 44.85h | 11 |
+| Week 5 | Tier 3 | 44.95h | 11 |
 
 ## Contents
 
@@ -205,7 +205,7 @@ whole design, there will be 3 of the 18650 holders to do my 3s2p setup.
 
 ### 2026-11-12: # GitHub Repo
 
-**3.5h**
+**3.6h**
 
 # GitHub Repo
 I wrote about my project in depth and added all the pictures related to it to finish my repository, I talked about the PCB, the CAD and what my project actually is and the BOM. I tried to write in detail but not excessively waffle, hopefully it is okay.
