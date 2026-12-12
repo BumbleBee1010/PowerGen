@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 5 | Tier 3 | 44.5h | 11 |
+| Week 5 | Tier 3 | 44.85h | 11 |
 
 ## Contents
 
@@ -257,7 +257,7 @@ This == 104.23, it is slightly different in Bom because I think I used a differe
 
 ### 2026-12-11: # Little Errors
 
-**1h**
+**1.35h**
 
 # Little Errors 
 I noticed my work yesterday was slightly wrong, I forgot to convert the euros into usd, so the batteries cost 11.90 euros but i just put 11.90 euros into the BOM which was wrong. I also noticed that I had 2 of the same file on the ordering the 3d printing stuff, so I fixed that and the price came down slightly. The difference basically levelled out.
