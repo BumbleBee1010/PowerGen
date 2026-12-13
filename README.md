@@ -4,8 +4,8 @@ A portable(-ish) power generator. That is made using a NEMA 23, a gear ratio and
 # How does it work?
 For the rotation, I decided to design a set of spur gears to achieve the necessary speed step-up ratio. So the hand crank generates enough force to turn the motor and generate voltage, about 20v to 35v I think it will achieve. This generated power will then be fed into a 3s2p 18650 powerbank and then that will output into 2 dual usb c chargers. 
 
-# PCB changes and results
-## Schematic
+## PCB changes and results
+### Schematic
 Originally, I was planning to add a usb c PD port and multiple usb a ports but then I realised it would push me way over budget so I decided to cut it and just use usb c, which is more common nowdays. It wasn't a big difference to change compared to the old schematic, however, I needed to remove/ repurpose some of the screw terminals.
 
 <img width="635" height="420" alt="image" src="https://github.com/user-attachments/assets/2d7dd09d-7a91-4be6-9085-c7fcaafd0b2f" />
@@ -15,7 +15,7 @@ New schematic
 Old schematic
 
 
-## Layout
+### Layout
 I did two versions of the PCB, one a 75 by 75 mm board and another smaller one. The main reason I changed the board was because it was too large but I now also realised that I had the wrong completely oversized capacitor in the first version which could have messed thing up. On the PCB, the plan is to route the motor's AC output into a rectifier bridge made of Schottky diodes, this should cause less of a voltage drop and output smoother voltage needed to go into the buck convertor. You can see on the images of the PCB that there are quite a few screw terminals dotted around the edge (and labelled) this is how all the components will connect. You can say the PCB is a hub for all the components. I will use 18 AWG wire to wire all the components together.
 
 <img width="475" height="400" alt="Screenshot 2026-11-12 073739" src="https://github.com/user-attachments/assets/595365eb-296a-4d28-927f-001255d30fb8" />
@@ -26,13 +26,13 @@ New designs
 <img width="400" height="400" alt="Screenshot 2026-11-08 095927" src="https://github.com/user-attachments/assets/7ceb2f9c-bb2e-499d-bb80-41cdc8fe2943" />
 Old design
 
-# CAD
+## CAD
 I did lots of CAD, I derived the Nema 23, which I got from GrabCAD, and edited it to have a d shaft. Basically did my entire design revolving around that. I started by creating a rough mount shape for the bits to all connect, then I did the gear ratio using GF Gear generator, an addon I installed into Fusion. Then I designed the Handle to attach to the gear, it attaches via some alignment holes and 4 M3 screws which should hopefully be secure enough. The parts are all allowed to spin smoothly because I am going to use bearings and push fit them. You can find the printable and editable fusion files in the CAD folder along with the entire project in a .f3d file. I ended up redesigning some of the parts slightly because I had made a mistake and it meant there were errors.
 
 <img width="817" height="622" alt="image" src="https://github.com/user-attachments/assets/7019180a-9b5d-4231-b43a-ecd06ca55f6a" />
 
 
-# BOM
+## BOM
 I did all the prices and it is slightly over the $100 budget, however, coupons and discounts will probably lower this price to be within budget. All the AliExpress stuff is free shipping, only the batteries, stepper and JLC stuff require shipping costs, which is about a quarter if the cost, mainly because of weight and bulk of some of the items and that the stepper and batteries are sourced from Europe/ the UK, which cost slightly more but shipping is infinitely less. 
 
 
