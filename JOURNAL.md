@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 5 | Tier 3 | 49.65h | 12 |
+| Week 5 | Tier 3 | 49.75h | 12 |
 
 ## Contents
 
@@ -271,7 +271,7 @@ I noticed my work yesterday was slightly wrong, I forgot to convert the euros in
 
 ### 2026-12-12: # CAD
 
-**4.65h**
+**4.75h**
 
 # CAD
 I noticed somehow my CAD seemed wrong, or at least the fusion copy I had saved was wrong. There were these bits sticking up from the gear in the model for some reason. I think when i was extruding I probably clicked join and it joined to the gear instead of the main handle body.
