@@ -29,7 +29,8 @@ Old design
 ## CAD
 I did lots of CAD, I derived the Nema 23, which I got from GrabCAD, and edited it to have a d shaft. Basically did my entire design revolving around that. I started by creating a rough mount shape for the bits to all connect, then I did the gear ratio using GF Gear generator, an addon I installed into Fusion. Then I designed the Handle to attach to the gear, it attaches via some alignment holes and 4 M3 screws which should hopefully be secure enough. The parts are all allowed to spin smoothly because I am going to use bearings and push fit them. You can find the printable and editable fusion files in the CAD folder along with the entire project in a .f3d file. I ended up redesigning some of the parts slightly because I had made a mistake and it meant there were errors. The handle and gear will be aligned by some alignment pins then can be screwed into place by some M3 screws.
 
-<img width="817" height="622" alt="image" src="https://github.com/user-attachments/assets/7019180a-9b5d-4231-b43a-ecd06ca55f6a" />
+<img width="1005" height="714" alt="image" src="https://github.com/user-attachments/assets/b2ed54ed-2a2c-4510-9571-e67d4fddb583" />
+*Cad in assembled shape
 
 
 ## BOM
