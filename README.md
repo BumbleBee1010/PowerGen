@@ -27,13 +27,10 @@ New designs
 Old design
 
 # CAD
-I did lots of CAD, I derived the Nema 23, which I got from GrabCAD, and edited it to have a d shaft. Basically did my entire design revolving around that. I started by creating a rough mount shape for the bits to all connect, then I did the gear ratio using GF Gear generator, an addon I installed into Fusion. Then I designed the Handle to attach to the gear, it attaches via some alignment holes and 4 M3 screws which should hopefully be secure enough. The parts are all allowed to spin smoothly because I am going to use bearings and push fit them.
+I did lots of CAD, I derived the Nema 23, which I got from GrabCAD, and edited it to have a d shaft. Basically did my entire design revolving around that. I started by creating a rough mount shape for the bits to all connect, then I did the gear ratio using GF Gear generator, an addon I installed into Fusion. Then I designed the Handle to attach to the gear, it attaches via some alignment holes and 4 M3 screws which should hopefully be secure enough. The parts are all allowed to spin smoothly because I am going to use bearings and push fit them. You can find the printable and editable fusion files in the CAD folder along with the entire project in a .f3d file. I ended up redesigning some of the parts slightly because I had made a mistake and it meant there were errors.
 
-<img width="500" height="350" alt="Screenshot 2026-11-08 204945" src="https://github.com/user-attachments/assets/73361538-b578-41d0-afad-8d07bf49bdfa" />
-<img width="500" height="350" alt="Screenshot 2026-11-08 205002" src="https://github.com/user-attachments/assets/da3a070d-e000-485e-a85c-21a97a16de4c" />
-<img width="500" height="350" alt="Screenshot 2026-11-08 205130" src="https://github.com/user-attachments/assets/387c8535-2009-4177-ab3e-65fb0f3d6f10" />
-<img width="500" height="350" alt="Screenshot 2026-11-08 205052" src="https://github.com/user-attachments/assets/987d3012-e63c-491a-a339-4b9298865543" />
-<img width="500" height="250" alt="image" src="https://github.com/user-attachments/assets/e82847f4-a95c-4818-b924-c1937370ac4a" />
+<img width="817" height="622" alt="image" src="https://github.com/user-attachments/assets/7019180a-9b5d-4231-b43a-ecd06ca55f6a" />
+
 
 # BOM
 I did all the prices and it is slightly over the $100 budget, however, coupons and discounts will probably lower this price to be within budget. All the AliExpress stuff is free shipping, only the batteries, stepper and JLC stuff require shipping costs, which is about a quarter if the cost, mainly because of weight and bulk of some of the items and that the stepper and batteries are sourced from Europe/ the UK, which cost slightly more but shipping is infinitely less. 
