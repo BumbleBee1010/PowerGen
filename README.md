@@ -51,3 +51,4 @@ I did all the prices and it is slightly over the $100 budget, however, coupons a
 | nickel strips 8*0.15mm | 1 | AliExpress | $2.74 | $2.74 | [AliExpress](https://www.aliexpress.com/item/1005005461283352.html) |
 | JLC stuff | 1 | JLC PCB & 3DP | $14.97 | $14.97 | [JLC PCB](https://cart.jlcpcb.com/) |
 | Estimated total shipping | 1 | — | — | $32.18 | — |
+| Estimated total| — | — | — | $102.93 | — |
