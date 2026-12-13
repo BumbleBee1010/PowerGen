@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 5 | Tier 3 | 53h | 13 |
+| Week 5 | Tier 3 | 53.5h | 13 |
 
 ## Contents
 
@@ -304,7 +304,7 @@ I uploaded all the new files in step printable form and .f3d for fusion editable
 
 ### 2026-12-13: # readme
 
-**3h**
+**3.5h**
 
 # readme 
 I updated the images in my readme to reflect the changes in the cad I did yesterday. I also made sure the BOM in my readme was all correct and had the necessary information, i.e links, name pricing quantity ect.
@@ -319,4 +319,7 @@ I checked everything from my readme to my cad, and my PCB to the schematic. All 
 ![image](https://halflife.hackclub-assets.com/sessions/91HF73JHUwEio9xtrq7tRJvOd8KiT0lT/c8e98a793f5549a371051c78b3ed715fedc4b250615f070ce45ed95c54d853b7.png)
 
  Trying to check some measurements and scrolling and changing the timeline too quickly also seemed to crash fusion a few times annoyingly. When it crashed it took like 30sec to close then longer to reopen and recover file.
+
 ![image](https://halflife.hackclub-assets.com/sessions/91HF73JHUwEio9xtrq7tRJvOd8KiT0lT/eafc9accac88a26e651ad21872e1c6527331dda2f56b379ca2e96c683000c00b.png)
+
+![image](https://halflife.hackclub-assets.com/sessions/91HF73JHUwEio9xtrq7tRJvOd8KiT0lT/1804d0993ac87c55b61c0cf22691a4a032ec1bc02cc6417c4823f2d3036492c6.png)
