@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 5 | Tier 3 | 51h | 13 |
+| Week 5 | Tier 3 | 52.5h | 13 |
 
 ## Contents
 
@@ -304,7 +304,7 @@ I uploaded all the new files in step printable form and .f3d for fusion editable
 
 ### 2026-12-13: # readme
 
-**1.25h**
+**2.75h**
 
 # readme 
 I updated the images in my readme to reflect the changes in the cad I did yesterday. I also made sure the BOM in my readme was all correct and had the necessary information, i.e links, name pricing quantity ect.
@@ -312,3 +312,8 @@ I updated the images in my readme to reflect the changes in the cad I did yester
 ![image](https://halflife.hackclub-assets.com/sessions/91HF73JHUwEio9xtrq7tRJvOd8KiT0lT/9b143c2950186b189ca1b553db51bfe11e06af7f69176029ed8e7f97e599b09f.png)
 
 ![image](https://halflife.hackclub-assets.com/sessions/91HF73JHUwEio9xtrq7tRJvOd8KiT0lT/5d85e9e15167e37a9c25802ef21acf58d84f4080e9f965ff2c52fa73f137b0e6.png)
+
+# Checking
+I checked everything from my readme to my cad, and my PCB to the schematic. All seemed in order and I am happy with it. For example I checked the labels on my PCB were correct and reflected the actual wiring, like below.
+
+![image](https://halflife.hackclub-assets.com/sessions/91HF73JHUwEio9xtrq7tRJvOd8KiT0lT/c8e98a793f5549a371051c78b3ed715fedc4b250615f070ce45ed95c54d853b7.png)
