@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 5 | Tier 3 | 52.5h | 13 |
+| Week 5 | Tier 3 | 52.25h | 13 |
 
 ## Contents
 
@@ -304,7 +304,7 @@ I uploaded all the new files in step printable form and .f3d for fusion editable
 
 ### 2026-12-13: # readme
 
-**2.75h**
+**2.5h**
 
 # readme 
 I updated the images in my readme to reflect the changes in the cad I did yesterday. I also made sure the BOM in my readme was all correct and had the necessary information, i.e links, name pricing quantity ect.
