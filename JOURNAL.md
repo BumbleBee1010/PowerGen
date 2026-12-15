@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 5 | Tier 3 | 61h | 14 |
+| Week 5 | Tier 3 | 68h | 14 |
 
 ## Contents
 
@@ -327,12 +327,13 @@ I checked everything from my readme to my cad, and my PCB to the schematic. All 
 
 ### 2026-12-14: Btw sorry, there is a lot, kind of need to read all to understand fully :) it is sectioned but each not fully on that thing so to say. Basically redid some of that CAD explain that, actually added a c
 
-**7.5h**
+**14.5h**
 
-Btw sorry, there is a lot, kind of need to read all to understand fully :) it is sectioned but each not fully on that thing so to say. Basically redid some of that CAD explain that, actually added a case, explained that and said will do the BOM next.
+Btw sorry, there is a lot, kind of need to read all to understand fully :) it is sectioned but each not fully on that thing so to say. Basically redid some of that CAD explain that, actually added a case, explained that and did some BOM stuff. I did this on like Sunday (13th) and Monday (14th) and only has time to journal on Tuesday (15th) but it is all just in for Mon becuase I could only journal within current week or whatever. I tried to keep stuff in chronological order.
+![image](https://halflife.hackclub-assets.com/sessions/91HF73JHUwEio9xtrq7tRJvOd8KiT0lT/4025fe1ed68b74c88f6187a19318f029c3803887dfe8f48b34dd17d99be8697d.png)
 
 # Review stuff
-The reviewer talked about ordering stuff from printing legion. And when I looked in the slack channel, it was $50 per kilo before shipping and my models were around 400g which would have been about $20 which is more than my JLC order. And shipping would probably be about the same anyway. 
+The reviewer talked about ordering stuff from printing legion. And when I looked in the slack channel, it was $50 per kilo before shipping and my models were around 400g which would have been about $20 which is more than my JLC order. And shipping would probably be about the same anyway. I looked at this first and found out the rough price. 
 
 # big Gear
 Anyway when I was looking at the 3d model to find out the weight (I ended up looking at JLC3DP to see what it said) I found out that somehow my 54t gear model had some extra pieces stuck to it. I guess an extrude joined to the wrong face. I then fixed that and then and made sure the handle, the place where the gear connects was correct and that seemed fine. 
@@ -365,6 +366,12 @@ First I started by thinking of a rough shape, layout and overall size which I al
 # new file
 Because I was basically starting a whole new process, I decided to create a new file for it in fusion. I the insert derive into fusion for each of the bits. The I started to design (mostly sketch extruding and lots of filleting at the end)
 
+# Joints
+Btw the like joints and degrees stuff you can see is where I added joints to fix stuff in place, and make it spin (revolute).
+
+![image](https://halflife.hackclub-assets.com/sessions/91HF73JHUwEio9xtrq7tRJvOd8KiT0lT/b947e8f8ff0e4de96b96c19f8f7cfa7127117d57b7e5ce8a1ef5b2339436661b.png)
+
+
 # base
 The base, is the batteries and the stepper constrained and an area for the rest of the electronics. I then extruded it up a certain amount. It is kind of hard to describe my thought and action process.
 
@@ -379,10 +386,38 @@ The battery part, top and bottom are the same, the top is 4mm instead of 3mm lik
 ![image](https://halflife.hackclub-assets.com/sessions/91HF73JHUwEio9xtrq7tRJvOd8KiT0lT/0a64bb81b10d1c73cb60af85dc5225296292df7847eef4ccdfca6c3e4d3905c0.png)
 *base
 
-# Joints
-Btw the like joints and degrees stuff you can see is where I added joints to fix stuff in place, and make it spin (revolute).
+# Helpfulness to future self
+I made part of the support area around the stepper less raised so that you could access the bottom slit for the nickel strips for the batteries
 
-![image](https://halflife.hackclub-assets.com/sessions/91HF73JHUwEio9xtrq7tRJvOd8KiT0lT/b947e8f8ff0e4de96b96c19f8f7cfa7127117d57b7e5ce8a1ef5b2339436661b.png)
+![image](https://halflife.hackclub-assets.com/sessions/91HF73JHUwEio9xtrq7tRJvOd8KiT0lT/1c367189ee6f52b41d4b8d4da0e024b54d0633f8529612e1360fec8a462f2d0f.png)
 
-# Next
-I will probably tidy stuff up with fillets and figure out how to support stuff.
+  
+
+# Supports
+I struggled to decide how to do supports and how to anchor the top and bottom plates together. I did multiple tries and in different places. I supressed a whole bunch of the timeline in fusion for when I did a support I didn't like. In the end, I decided that 3 support were enough because the nema should act as a solid anchor anyway. The supports were also half a way to stop the top from falling of if you flipped the entire thing upside down. I made it so the supports protruded from the base and could be attatched to the top by m3 screws and an area on each pillar to be able to use a hex nut as a locking screw.
+
+![image](https://halflife.hackclub-assets.com/sessions/91HF73JHUwEio9xtrq7tRJvOd8KiT0lT/65082489b5fd0b92d622b2e2e0b1491bc845b70f37f4ac85386a12b3e1a4eb7a.png)
+
+![image](https://halflife.hackclub-assets.com/sessions/91HF73JHUwEio9xtrq7tRJvOd8KiT0lT/b7336a71bd999753eff67743ad0f043256b7e37e1fa00f0bd4dc0cc0d9c22b62.png)
+*slots about 14mm down for 25mm screws
+
+![image](https://halflife.hackclub-assets.com/sessions/91HF73JHUwEio9xtrq7tRJvOd8KiT0lT/03adb198a65b72240442dd9d6499f3218f4eceecf0094099e8c33d372e54ad63.png)
+*the three supports or anchor points
+
+# general yap about Fillets
+I filleted the entire base at the end, you know in fusion when you have fillets and you can add different measurements for each side. So I had like 6 edges/ faces say at 1mm, the. Like 2 edges at say 0.25mm then like 3 faces at 0.5mm in one fillet shown in timeline then and multiple fillets. This was to ease the load on my computer because when I was chamfering that gear, my computer crashed. I am pretty sure every surface that can be reasonably filleted is filleted so that is nice and everything should look clean.
+
+![image](https://halflife.hackclub-assets.com/sessions/91HF73JHUwEio9xtrq7tRJvOd8KiT0lT/3d18422809ad23223a579a0a89a352ae106c66eb6fdabd1e30a5d355b1a0d595.png)
+*end of timeline be looking
+
+![image](https://halflife.hackclub-assets.com/sessions/91HF73JHUwEio9xtrq7tRJvOd8KiT0lT/ac6ba0cf84f6812306505cb999a9efc8598db68b5a831fbc8048932a1b8ca552.png)
+![image](https://halflife.hackclub-assets.com/sessions/91HF73JHUwEio9xtrq7tRJvOd8KiT0lT/dddb0d70f771d6c27299ba09d3e80975d853bff8a6b0a7faa35d677cacd9ade1.png)
+*you can see fillets in the photos but not all to clear.
+
+# quote
+I then downloaded the step file then got a quote on JLC 3DP and you know, it was only like $3 more than before which ain't bad. We just don't talk about how on my BOM it currently says 3d printing stuff only costs like $11. This was because I was trying to stay under 100 USD. ( Easier to write USD that find the symbol... $).
+
+![image](https://halflife.hackclub-assets.com/sessions/91HF73JHUwEio9xtrq7tRJvOd8KiT0lT/de0b9a04c426aecf7f1250033b6ce081b893002c87209a22dfe3f72322f14f93.png)
+
+# realisation 
+I realised that I can just use my coins to get extra grant money. Currently I think I will only need like an extra like $15 or so so only 15 coins which is only like a soldering iron. Not too much over hopefully.
