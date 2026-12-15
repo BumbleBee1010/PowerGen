@@ -1,8 +1,8 @@
 # PowerGen
-A portable(-ish) power generator. That is made using a NEMA 23, a gear ratio and power is made by turning a hand crank. PowerGen is my idea of a off grid power bank. It is a prototype and partly designed and is a first iteration on a tight budget.
+A portable(-ish) power generator. That is made using a NEMA 23, a gear ratio and power is made by turning a hand crank. PowerGen is my idea of a off grid small power generator, at roughly 130mm×90mm×120mm (l×w×h). It is a prototype on a budget.
 
-# How does it work?
-For the rotation, I decided to design a set of spur gears to achieve the necessary speed step-up ratio. So the hand crank generates enough force to turn the motor and generate voltage, about 20v to 35v I think it will achieve. This generated power will then be fed into a 3s2p 18650 powerbank and then that will output into 2 dual usb c chargers. 
+## How does it work?
+The user will turn the hand crank which is connected to a gear ratio which will step up the speed going into the nema 23 stepper motor to make is spin. The stepper will be connected to the buck converter through some Schottky diodes and capacitor which will then step the voltage down to charge a 3s2p battery resovoir made of 18650s. You will then be able to draw power out using 2 dual usb c ports.
 
 ## PCB changes and results
 ### Schematic
@@ -27,7 +27,13 @@ New designs
 Old design
 
 ## CAD
-I did lots of CAD, I derived the Nema 23, which I got from GrabCAD, and edited it to have a d shaft. Basically did my entire design revolving around that. I started by creating a rough mount shape for the bits to all connect, then I did the gear ratio using GF Gear generator, an addon I installed into Fusion. Then I designed the Handle to attach to the gear, it attaches via some alignment holes and 4 M3 screws which should hopefully be secure enough. The parts are all allowed to spin smoothly because I am going to use bearings and push fit them. You can find the printable and editable fusion files in the CAD folder along with the entire project in a .f3d file. I ended up redesigning some of the parts slightly because I had made a mistake and it meant there were errors. The handle and gear will be aligned by some alignment pins then can be screwed into place by some M3 screws.
+### Start
+I did lots of CAD, I derived the Nema 23, which I got from GrabCAD, and edited it to have a d shaft. And did my entire design revolving around that. Then I modelled the two gears, a smaller 12 tooth and larger 54 tooth for a 4.5:1 gear ratio, into fusion  using GF Gear generator, an addon I installed into Fusion. Then I designed the Handle to attach to the large 54 tooth gear, it attaches via some alignment holes and 4 M3 screws which should secure it. The parts will be able to spin smoothly through the use of 608 bearings.
+
+### Iteration
+I did 2 major iteration of my project 
+
+You can find the printable and editable fusion files in the CAD folder along with the entire project in a .f3d file. 
 
 <img width="1005" height="714" alt="image" src="https://github.com/user-attachments/assets/b2ed54ed-2a2c-4510-9571-e67d4fddb583" />
 *Cad in assembled shape
