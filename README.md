@@ -1,5 +1,5 @@
 # PowerGen
-A portable(-ish) power generator. That is made using a NEMA 23, a gear ratio and power is made by turning a hand crank. PowerGen is my idea of a off grid small power generator, at roughly 130mm×90mm×120mm (l×w×h). It is a prototype on a budget.
+A portable(-ish) power generator. That is made using a NEMA 23, a gear ratio and power is made by turning a hand crank. PowerGen is my idea of a off grid small power generator, at roughly 130mm×90mm×110mm (l×w×h), plus about 30mm for height of the knob. It is a prototype on a budget.
 
 ## How does it work?
 The user will turn the hand crank which is connected to a gear ratio which will step up the speed going into the nema 23 stepper motor to make is spin. The stepper will be connected to the buck converter through some Schottky diodes and capacitor which will then step the voltage down to charge a 3s2p battery resovoir made of 18650s. You will then be able to draw power out using 2 dual usb c ports.
