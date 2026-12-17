@@ -27,7 +27,7 @@ New designs
 Old design
 
 # All wiring
-The PCB is just as a main hub for all the components to connect to. Below is a rough diagram of how the rest of the components will be connected. The lines connect components, the colours represent red - pos+, black - neg-, 4 wires out of stepper are the actual colours of the wires. Colouring is used where possible, and when wires overlap, one crosses the other using a triangle shape. 
+The PCB is just as a main hub for all the components to connect to. Below is a rough diagram of how the rest of the components will be connected. The lines connect components, the colours represent red - pos+, black - neg-, 4 wires out of stepper are the actual colours of the wires. Colouring is used where possible, and when wires overlap, one crosses the other using a triangle shape. Below shows how each components connects to the pcb via screw terminals and the batteries are arranged in a 3s2p config. The text in the bottom left was just a reference so I knew which wires to connect where for the step down convertor. In the top left are the batteries and BMS, bottom left are the usb c ports and switches for them, centre bottom is the custom PCB, top right is the stepper motor and in the bottom right is the buck step down convertor.
 
 <img width="1260" height="714" alt="Screenshot 2026-12-16 212618" src="https://github.com/user-attachments/assets/0954f522-699a-4e4b-a7e4-816be9f336b7" />
 
