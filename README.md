@@ -26,6 +26,12 @@ New designs
 <img width="400" height="400" alt="Screenshot 2026-11-08 095927" src="https://github.com/user-attachments/assets/7ceb2f9c-bb2e-499d-bb80-41cdc8fe2943" />
 Old design
 
+# All wiring
+The PCB is just as a main hub for all the components to connect to. Below is a rough diagram of how the rest of the components will be connected. The lines connect components, the colours represent red - pos+, black - neg-, 4 wires out of stepper are the actual colours of the wires. Colouring is used where possible, and when wires overlap, one crosses the other using a triangle shape. 
+
+<img width="1260" height="714" alt="Screenshot 2026-12-16 212618" src="https://github.com/user-attachments/assets/0954f522-699a-4e4b-a7e4-816be9f336b7" />
+
+
 ## CAD
 ### Start
 I did lots of CAD, I derived the Nema 23, which I got from GrabCAD, and edited it to have a d shaft. And did my entire design revolving around that. Then I modelled the two gears, a smaller 12 tooth and larger 54 tooth for a 4.5:1 gear ratio, into fusion  using GF Gear generator, an addon I installed into Fusion. Then I designed the Handle to attach to the large 54 tooth gear, it attaches via some alignment holes and 4 M3 screws which should secure it. The parts will be able to spin smoothly through the use of 608 bearings.
