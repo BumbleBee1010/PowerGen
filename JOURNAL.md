@@ -428,7 +428,7 @@ I realised that I can just use my coins to get extra grant money. Currently I th
 **1.25h**
 
 # Bom
-I updated the BOM to include the right pricing and links for everything I changed and did. I also added up the totals in each cart to about the same price (within 50 cents (probably different conversion rate or typo...))
+I updated the BOM to include the right pricing and links for everything I changed and did. I also added up the totals in each cart to about the same price (within 50 cents (probably different conversion rate or typo...)) Hopefully I can get the extra $20 converted from some coins.
 
 ![Screenshot 2026-12-15 173929](https://halflife.hackclub-assets.com/sessions/91HF73JHUwEio9xtrq7tRJvOd8KiT0lT/867326b551c857ea2ceb1f920fa5c127b989a5cdaec75fb23e849535ac20d73b.png)
 
